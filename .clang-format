@@ -1,0 +1,30 @@
+# Based on the Google C++ style, with 4-space indentation and aligned
+# declarations for readability.
+---
+Language: Cpp
+BasedOnStyle: Google
+Standard: c++20
+
+IndentWidth: 4
+ColumnLimit: 160
+AccessModifierOffset: -4
+
+PointerAlignment: Left
+DerivePointerAlignment: false
+
+# Line up consecutive declarations, assignments, and trailing comments so
+# struct fields and header construction read as neat columns.
+AlignConsecutiveAssignments: true
+AlignConsecutiveDeclarations: true
+AlignTrailingComments: true
+
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+
+KeepEmptyLinesAtTheStartOfBlocks: false
+SpaceAfterCStyleCast: false
+
+# Systems code is sensitive to system-header include order; leave it alone.
+SortIncludes: false
+IncludeBlocks: Preserve
